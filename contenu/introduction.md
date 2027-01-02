@@ -1,0 +1,3 @@
+L'inventaire des lavoirs et fontaines d'Ouessant compte 83 lavoirs et 59 fontaines à ce jour. Les recherches documentaires réalisées pour le constituer nous ont amenés à élargir son spectre aux mares et routoirs anciens dont la localisation est principalement issue du cadastre de 1842. 
+
+Cette page synthétise le contenu de l'inventaire et la méthode suivie pour le constituer. Les sources et références bibliographiques que nous avons utilisées sont listées dans la section "Références".

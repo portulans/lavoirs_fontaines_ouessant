@@ -1,0 +1,172 @@
+[
+    {
+        "id":1,
+        "author":"",
+        "title":"Association Poull Ha Feunteun",
+        "editor":"",
+        "year":"...-2015",
+        "type":"site web",
+        "comment":"Site de l'ancienne association Poull Ha Feunteun, dissoute en 2015, qui a réalisé l'entretien de nombreux lavoirs et fontaines. Elle faisait suite à l'association Ouessant Friches fondée en 1995.",
+        "url":"http://poullhafeunteun.unblog.fr/"
+    },
+    {
+        "id":2,
+        "author":"",
+        "title":"Le Petit Patrimoine Ouessantin",
+        "editor":"",
+        "year":"depuis 2026",
+        "type":"site web",
+        "comment":"Page Facebook de l'association Le Petit Patrimoine Ouessantin fondée en 2026 pour entretenir le petit patrimoine bâti de l'île.",
+        "url":"https://www.facebook.com/profile.php?id=61588590510610"
+    },
+    {
+        "id":5,
+        "author":"",
+        "title":"Archives départementales du Finistère",
+        "editor":"",
+        "year":"",
+        "type":"site web",
+        "comment":"Conservent le cadastre ancien de l'île d'Ouessant (plans parcellaires et registres d'états de sections numérisés).",
+        "url":"https://recherche.archives.finistere.fr/archive/resultats/cadastre3/n:144?RECH_commune_Libel=Ouessant%20(Finist%C3%A8re)|&RECH_commune_Md5=18c67f1b218b326bb3bb7d5e24001e90|&type=cadastre3"
+    },
+    {
+        "id":7,
+        "author":"",
+        "title":"Remonter le temps",
+        "editor":"IGN",
+        "year":"",
+        "type":"site web",
+        "comment":"Site comprenant les photographies aériennes anciennes résultant des campagnes de vol de l'IGN. Comprend également 4 séries de cartes anciennes.",
+        "url":"https://remonterletemps.ign.fr/"
+    },
+    {
+        "id":8,
+        "author":"P. Bohéas",
+        "title":"Topographie médicale de l'île d'Ouessant",
+        "editor":"Faculté de médecine de Paris",
+        "year":"1883",
+        "type":"these",
+        "comment":"Thèse de médecine",
+        "url":"https://numerabilis.u-pariscite.fr/s/numerabilis/item/227413"
+    },
+    {
+        "id":9,
+        "author":"Dominique Moigne Mélard",
+        "title":"Médecine officielle et médecine traditionnelle de l'île d'Ouessant",
+        "editor":"Université Rennes I",
+        "year":"1986",
+        "type":"these",
+        "comment":"Thèse de pharmacologie",
+        "url":"https://www.sudoc.abes.fr/cbs/DB=2.1//SRCH?IKT=12&TRM=042492106"
+    },
+    {
+        "id":10,
+        "author":"Nathalie Guen",
+        "title":"Ouessant : la médecine au bout du monde",
+        "editor":"Université de Bretagne Occidentale",
+        "year":"1994",
+        "type":"these",
+        "comment":"Thèse de médecine",
+        "url":"https://www.sudoc.abes.fr/cbs/DB=2.1/SRCH?IKT=12&TRM=041504674"
+    },
+    {
+        "id":11,
+        "author":"Thomas Chiron",
+        "title":"Quelle gestion durable des ressources en eau et du risque de pénurie sur les petites îles ?",
+        "editor":"Université de Bretagne Occidentale",
+        "year":"2008",
+        "type":"these",
+        "comment":"Thèse de géographie. Contient une cartographie partielle des fontaines et lavoirs d'Ouessant (page 198).",
+        "url":"https://theses.hal.science/tel-00281315"
+    },
+    {
+        "id":12,
+        "author":"Maï Sous Dantec et Gwenc'hlan Le Scouëzec",
+        "title":"Enez Eusa, Ouessant mystérieux : petit guide de l'île d'Ouessant",
+        "editor":"Élisart Éditeur",
+        "year":"2001",
+        "type":"livre",
+        "comment":"Ouvrage qui traite des traditions et légendes associées aux sources, fontaines et lavoirs d'Ouessant.",
+        "url":"https://www.vers-les-iles.fr/livres/Iroise/Dantec_LeSc.html"
+    },
+    {
+        "id":13,
+        "author":"PNRA / Poull Ha Feunteun",
+        "title":"Localisation des lavoirs et fontaines sur Ouessant",
+        "editor":"",
+        "year":"",
+        "type":"données",
+        "comment":"Données géographiques établies d'après une carte-inventaire des lavoirs de l'association Poull Ha Feunteun datant de 2010, géoréférencée en 2013 par le PNRA (inventaire partiel, coordonnées peu précises).",
+        "url":"https://demo.georchestra.org/geonetwork/srv/api/records/85c5d9d5-1a63-4907-9f6b-2149cca82255"
+    },
+    {
+        "id":14,
+        "author":"Mikael Madeg et Per Pondaven",
+        "title":"Renabl anoiou lehiou inizi Kornog Gouled Leon. Levrenn genta, Tro Enez Eusa",
+        "editor":"Emgleo Breiz : ar Skol",
+        "year":"2004",
+        "type":"livre",
+        "comment":"Ouvrage d'onomastique rédigé en breton qui contient un inventaire très complet des toponymes du domaine maritime ouessantin, incluant plusieurs sources, fontaines et lavoirs.",
+        "url":"https://catalogue.bnf.fr/ark:/12148/cb39168608c"
+    },
+    {
+        "id":15,
+        "author":"P.-L. Appriou",
+        "title":"Approche sociologique et médicale de l'île d'Ouessant",
+        "editor":"Université de Bordeaux",
+        "year":"1979",
+        "type":"these",
+        "comment":"Thèse de médecine",
+        "url":""
+    },
+    {
+        "id":16,
+        "author":"Albert Poulain et Bernard Rio",
+        "title":"Fontaines de Bretagne",
+        "editor":"Coop Breizh",
+        "year":"2008",
+        "type":"livre",
+        "comment":"",
+        "url":"https://catalogue.bnf.fr/ark:/12148/cb41405748f"
+    },
+    {
+        "id":17,
+        "author":"Noël Spéranze",
+        "title":"Enez-Eusa : petite histoire inédite de l'île d'Ouessant",
+        "editor":"",
+        "year":"1937",
+        "type":"livre",
+        "comment":"Réédité par les Éditions des Régionalismes.",
+        "url":"https://catalogue.bnf.fr/ark:/12148/cb42593329r"
+    },
+    {
+        "id":18,
+        "author":"Loïc Malgorn",
+        "title":"L'île d'Ouessant vue par les peintres et les artistes",
+        "editor":"",
+        "year":"",
+        "type":"site web",
+        "comment":"Site web personnel présentant un inventaire des peintures, oeuvres d'arts, photographies anciennes et ouvrages sur Ouessant.",
+        "url":"https://ouessant.e-monsite.com/"
+    },
+    {
+        "id":19,
+        "author":"Françoise Péron",
+        "title":"Ouessant, l'île sentinelle  : vie et traditions d'une île bretonne",
+        "editor":"Le Chasse-marée",
+        "year":"1997",
+        "type":"livre",
+        "comment":"2e édition. Ouvrage sur l'histoire et la culture de l'île d'Ouessant.",
+        "url":"https://catalogue.bnf.fr/ark:/12148/cb37174333q"
+    },
+    {
+        "id":20,
+        "author":"Collectif",
+        "title":"Saint Paul Aurélien - Ouessant, 491-1991",
+        "editor":"",
+        "year":"1991",
+        "type":"livre",
+        "comment":"",
+        "url":""
+    }
+]

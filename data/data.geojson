@@ -1,0 +1,2584 @@
+{
+ "type": "FeatureCollection",
+ "name": "data",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 3,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Stang ar Stiff",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir de Stang Ar Stiff est alimenté par une fontaine reliée à lui par un canal d'écoulement.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Un lavoir (ou doué) ainsi qu'une fontaine sont représentés sur le plan parcellaire de 1842 mais ne sont pas mentionnés dans l'état de sections associé. Le lavoir est indiqué comme tel sur le plan de 1910. Le lavoir n'est pas clairement visible sur les photographies aériennes en raison de la végétation. Il a été ajouté en 2013 à la base de données topographiques de l'IGN en tant que \"Point d'eau\".",
+    "num_cad_1842": "J721",
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000000320239586",
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "En 2026, le lavoir est visible mais commence à être envahi par la végétation. Il n'est pas entretenu.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.061347094788807,
+     48.46983514033458
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 4,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine Saint-Gildas",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "La fontaine est de grande taille et a une forme allongée. Plusieurs marches s'enfoncent dans le sol et permettent d'accéder à l'eau selon son niveau. Une petite statue de St-Gildas, créée par un artisan local, a été installée au fond de la fontaine par l'association Poull Ha Feunteun en 2015.",
+    "alt-name": "",
+    "src_c1842": true,
+    "sources": "Les pierres gravées qui mènent à la fontaine sont les dernières traces d'un très ancien cimetière qui était situé à proximité de la chapelle.\nUne source est représentée à cet endroit sur le plan parcellaire cadastral de 1842 et sur le plan d'ensemble de 1910. La fontaine a été ajoutée à la base de données topographiques de l'IGN en 2013.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": "Le bassin qui devance la fontaine aurait été construit avec les neuf pierres qui auraient servi à lester la barque de pierres de saint Gildas pour sa traversée de la Manche depuis la Grande-Bretagne [Poulain et Rio, 2008]. ",
+    "usages": null,
+    "nom-explication": "La chapelle est placée est dédiée à Saint Gildas et à Notre-Dame-de-Bon-Voyage.",
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;pebccb3bf-21c9-4817-9051-1fdc43354dd9;c262.83/-6.26/30;m17/48.45475/-5.126959;vd;udefault",
+    "identifiant_bdtopo": "PAIHYDRO0000000320239589",
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.127216959248577,
+     48.454666465752936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 5,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine de Poull Féas",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine est assez grande, les pierres sont enduites à la différence de nombreuses fontaines à Ouessant.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Une source est représentée à cet endroit sur le plan cadastral de 1842. La fontaine a été ajoutée à la base de données topographiques de l'IGN en 2013 (en tant que Source).",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": "",
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000000320239583",
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.105296142607641,
+     48.459586044888596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 6,
+    "type": "lavoir",
+    "source": "Poull Ha Feunteun",
+    "nom": "Poull ar C'hrakou",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Il s'agit d'un lavoir partiellement maçonné situé dans une roselière.",
+    "alt-name": "Lavoir du Stankou (aval)",
+    "src_c1842": true,
+    "sources": "Dans le cadastre de 1842, un ensemble de parcelles décrites comme des \"douets\" sont indiquées à l'emplacement du lavoir. Le lavoir est nettement visible sur les photographies aériennes de 1963.",
+    "num_cad_1842": "A1445, A1447-A1453, A1455",
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": "Le lavoir était utilisé par les populations les plus modestes (\"ar C'hrakou\"). Les foyers les plus aisés utilisaient un lavoir situé quelques dizaines de mètres en amont, également alimenté par le ruisseau du Stankou.",
+    "nom-explication": "Le nom a été inventorié par Mikael Madeg et Per Pondaven dans leur ouvrage sur la toponymie littorale d'Ouessant (1999).",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.131382847813514,
+     48.457621314638686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 10,
+    "type": "lavoir",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Prad Doulou",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "",
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "dégradé",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p066bbcf8-89c7-4baf-a0c1-121b53e5d049;c80.36/-18.76/30;m17.45/48.462473/-5.099734;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "En 2026, le lavoir est complètement recouvert par la végétation.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.099621602554203,
+     48.462483202015264
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 11,
+    "type": "lavoir",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Poull Dragas",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est alimenté par un ruisseau.",
+    "alt-name": "Lavoir de Poull Du, Lavoir de Poull Jiliou",
+    "src_c1842": false,
+    "sources": "Aucun espace en eau n'est représenté sur le plan parcellaire de 1842 (ni n'est mentionné dans le registre d'état de sections). Le lavoir est représenté sur le plan de 1910. Il est visible sur les photographies aériennes récentes. Le lavoir a été ajouté à la base de données topographiques de l'IGN en 2009. ",
+    "num_cad_1842": "C2402",
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "\"Poull Du\" est le nom du groupe de parcelles dans le cadastre ancien (plans et registre d'état de section). \"Poull Dragas\" est le nom mentionné dans la carte-inventaire de l'association Poull Ha Feunteun (Chiron 2008). On retrouve ce second nom dans les bases de données géographiques récentes et notamment sur les sites d'ornithologie. Il serait intéressant d'en savoir plus sur son origine. Le lavoir est aussi nommé \"Poull Jiliou\" par les anciens du quartier : ce nom est utilisé dans le cadastre ancien pour désigner un groupe de parcelles adjacent au hameau de Keranchas, côté ouest. ",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000000225149605",
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir a été restauré par des habitants du quartier.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.098640603391954,
+     48.46747389349245
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 13,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Stang ar Glann",
+    "precision_geom": "affinée",
+    "statut": "détruit",
+    "src_p1910": true,
+    "description": "Le lavoir était situé dans un ru qui passait entre l'actuel camping et les casernes. Ce ru a été comblé vers 1981, le lavoir a donc été détruit.",
+    "alt-name": "",
+    "src_c1842": false,
+    "sources": "Un lavoir et une fontaine sont indiqués sur le plan de 1910 à cet endroit, ils se trouvent dans l'emprise de la caserne. La caserne a été construite vers 1904. 300 soldats du 20e régimement d'infanterie coloniale y ont été stationnés jusqu'en août 1914. Un muret en angle droit, pouvant correspondre au lavoir, est visible sur les photographies aériennes de 1963. ",
+    "num_cad_1842": null,
+    "acces": null,
+    "existant_etat": null,
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "\"Stang ar Glann\" est le nom du vallon perpendiculaire à Stang ar Merdy. Le ruisseau qui traverse le vallon est aujourd'hui canalisé.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.090496466706162,
+     48.458615679844094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 19,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Porz Guéguen",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est alimenté par une fontaine.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "Le plan d'ensemble de 1910 indique une source à cet emplacement. En 1932, le conseil municipal d'Ouessant vote à l'unanimité un budget de 1 800 francs pour la construction de trois lavoirs, dont un à Kergoff. Le lavoir a été ajouté à la base de données topographiques de l'IGN en 2009.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": "",
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000000225149608",
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine ont fait l'objet d'un entretien régulier par l'association Poull Ha Feunteun jusqu'à 2014/2015.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.120472343148887,
+     48.46113220111147
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 20,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir du Niou Huella",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est alimenté par une fontaine qui est aussi probablement la source du ruisseau qui s'écoule vers An Aod Bihan.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Le lavoir est clairement visible sur photographies aériennes de 1952, 1963 et 1972. La zone en eau est visible sur les photographies aériennes récentes.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir est entretenu par l'association Le Petit Patrimoine ouessantin.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.109541404012467,
+     48.46183849639693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 21,
+    "type": "lavoir",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir du Picard",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "",
+    "alt-name": "",
+    "src_c1842": true,
+    "sources": "Le plan parcellaire cadastral représente 3 doués, qui sont mentionnés dans l'état de sections associé. Le lavoir est indiqué sur le plan d'ensemble de 1910. Il est clairement visible sur les photographies aériennes des années 1950 à aujourd'hui. Le lavoir a été ajouté à la base de données topographiques de l'IGN en 2009. \nUne fontaine est mentionnée sur la carte de Poull Ha Feunteun mais n'a pas été retrouvée. Une habitante du quartier nous a indiqué qu’il n’y en avait pas.",
+    "num_cad_1842": "C1622-C1625",
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000000225149606",
+    "natura2000": false,
+    "environnement": "Le lavoir est situé dans une zone humide ce qui permet son alimentation en eau.",
+    "entretien": "Le lavoir est entretenu par l'association Le Petit Patrimoine ouessantin.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.103990974145739,
+     48.46286639214956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 22,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Kergadou",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est alimenté par une fontaine. Les margelles sont maçonnées et le lavoir est entouré d'un muret.",
+    "alt-name": "",
+    "src_c1842": false,
+    "sources": "Il n'y a pas de zone en eau visible sur le plan parcellaire de 1842. L'état de sections associé indique que la parcelle est un \"douet\".  Le lavoir est indiqué sur le plan de 1910 sous la dénomination \"Source et Lavoir\". Le lavoir est visible sur les photos aériennes anciennes et actuelles. Il a été ajouté à la base de données topographiques de l'IGN en 2013.",
+    "num_cad_1842": "C748bis",
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "\"Kergadou\" est le nom du hameau situé au sud du lavoir. Dans le registre d'état de sections de 1842, le lot de parcelles comprenant le lavoir porte le nom de \"Quichen ar Feunteun\".",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000000325298211",
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir a été restauré et est entretenu par des voisins et par l'association Le Petit Patrimoine Ouessantin en 2026.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.100370253168408,
+     48.468008524359206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 24,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Bougue Feunteun / Kernic",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est alimenté par une fontaine située quelques mètres en amont et reliée à lui par un canal d'écoulement.",
+    "alt-name": "",
+    "src_c1842": true,
+    "sources": "Le plan parcellaire de 1842 indique une fontaine et ce qui semble être un doué, qui ne sont pas évoqués dans l'état de sections. Le plan de 1910 représente une fontaine et un lavoir. Le lavoir est visible sur les photographies aériennes anciennes (vers 1960 notamment) et récentes.",
+    "num_cad_1842": "G1459",
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "Le lavoir est nommé \"Poull Ar C'hernig\" en breton [Madeg et Pondaven, 2004]. L'anse située directement en aval est nommée \"Bougue Feunteun\" [Madeg et Pondaven, 2004].",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par les agents du Parc naturel régional d'Armorique.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.083224503884125,
+     48.47192327356712
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 26,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Kadoran",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Le lavoir est relié à deux sources différentes : celle associée à la fontaine située en amont et celle qui alimente le cours d'eau qui traverse le vallon de Stang ar Vilin et se jette dans la grève de Beninou.",
+    "alt-name": "Lavoir de Stang ar Vilin",
+    "src_c1842": true,
+    "sources": "Une mare est représentée à cet emplacement sur le plan parcellaire cadastral de 1842. Le lavoir est clairement visible sur les photos aériennes 1965-1980.",
+    "num_cad_1842": null,
+    "acces": null,
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "Kadoran est le nom de la pointe sur laquelle se trouve le lavoir. Le lavoir et la fontaine sont aussi désignés par le nom breton \"Poull Ar Stivellenn\" [Madeg et Pondaven, 2004].",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par les agents du Parc naturel régional d'Armorique. Jusqu'à 2015, ils étaient entretenus par l'association Poull Ha Feunteun.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.068993419254626,
+     48.478376239412476
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 27,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir du Stiff",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Ensemble composé d'un lavoir et d'une fontaine.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Deux rectangles bleus sont visibles sur le plan parcellaire de 1842. Leur nature n'est pas précisée dans l'état de sections. Le lavoir est indiqué comme tel sur le plan de 1910. Il a été ajouté à la base de données topographiques de l'IGN en 2015.",
+    "num_cad_1842": "J750",
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "Dans le cadastre de 1842, le lot de parcelles est nommé \"Mez Feunteun ar Stiff\". ",
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;pf47b87e3-a9a0-4914-ac74-df0276e3b411;c274.14/-9.09/61;m20.12/48.4685514/-5.0591042;vd;udefault",
+    "identifiant_bdtopo": "PAIHYDRO0000000349906648",
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par la municipalité d'Ouessant.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.05929197061409,
+     48.468564002102596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 28,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Pen ar Lann",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est entouré d'une fontaine et d'un abreuvoir.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Le lavoir et une fontaine (abreuvoir actuel ?) sont représentés et nommés (\"Lavoir et fontaine\") sur le plan parcellaire cadastral de 1842. Le plan de 1910 représente et mentionne explicitement un lavoir. Le lavoir a été ajouté à la base de données topographiques de l'IGN en 2013.",
+    "num_cad_1842": "J3098-J3099",
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "\"Pen ar Lann\" est le nom du hameau. Dans le cadastre de 1842, le nom donné aux deux parcelles associées au lavoir est \"Trinquis ar feunteun\".",
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p431c315c-a0bf-454c-8553-c1c1899d1f01;c136.80/-10.68/55;m18.89/48.4617775/-5.0544307;vd;udefault",
+    "identifiant_bdtopo": "PAIHYDRO0000000320239585",
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir et ses abords sont entretenus régulièrement par les habitants de Pen ar Lann.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.054181451369579,
+     48.46158075701061
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 29,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Poull Bojer",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Le lavoir est alimenté par une fontaine. Il est entretenu.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Le lavoir et la fontaine figurent sur le plan parcellaire de 1842. Ils ne sont pas représentés sur le plan de 1910. Le lavoir a été ajouté à la base de données topographiques de l'IGN en 2015.",
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p31daffab-dd02-4694-8c8a-2400244d2156;c100.89/-30.46/30;m18/48.458283/-5.061261;vd;udefault",
+    "identifiant_bdtopo": "PAIHYDRO0000000320239581",
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par le voisinage.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.061190263724601,
+     48.45822655587832
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 30,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir du Cléguer",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est situé en contrebas de la chapelle de Kerber, entre Kerber et Keryégu. Il est alimenté par une fontaine. Le cours d'eau se poursuit dans le stang. Il présente l'originalité d'être composé de deux bassins: un grand bassin (similaire à ceux d'autres lavoirs à Ouessant) puit un plus petit bassin qui se déverse dans le canal d'écoulement. La fonction exacte de chaque bassin n'est pas certaine à ce jour.",
+    "alt-name": "Lavoir de Kergoff, Lavoir de Kergo, Lavoir de Keryégu, Lavoir de Kerber",
+    "src_c1842": true,
+    "sources": "Une fontaine et une série de petites mares sont indiquées sur le plan parcellaire de 1842. L'état des sections ne donne pas de détails. Ce point est désigné comme une « Source » (ou une fontaine) sur le plan de 1910. \nEn 1932, le conseil municipal d'Ouessant vote à l'unanimité un budget de 1 800 francs pour la construction de trois lavoirs, dont un à Kergoff. ",
+    "num_cad_1842": "O2467",
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "Le nom \"Lavoir du Cléguer\" est utilisé par les habitants du hameau qui l'ont hérité de leurs grands-parents. Dans le cadastre de 1842, le groupe de parcelles situé à l'est est appelé \"Mez Cléguer\". Toujours dans ce même cadastre, le groupe de parcelles dans lequel se trouve le lavoir est appelé \"Prat Kergoff\". Les autres noms (Kerber et Keryégu) font référence aux hameaux environnants.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par l'association Le Petit Patrimoine ouessantin ainsi que par le voisinage depuis 2026.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.068547495581776,
+     48.45786068412098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 31,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Zourn",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est alimenté en eau par une fontaine située un peu en amont et reliée à lui par un canal d'écoulement.",
+    "alt-name": "Lavoir de Sourn",
+    "src_c1842": true,
+    "sources": "Un doué/lavoir est représenté sur le plan parcellaire de 1842.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": "",
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par l'association.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.076114260000541,
+     48.45621996828455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 32,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Kerhuel",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est entretenu. Il est toujours abondamment irrigué par la fontaine adjacente.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "Le lavoir n'apparait pas dans le cadastre de 1842.",
+    "num_cad_1842": null,
+    "acces": "Terrain privé, visible depuis la route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p1cca4886-5d00-4152-8a83-67f47f3bc088;c125.52/-8.55/30;m17/48.455631/-5.092871;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par le voisinage.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.092620310194229,
+     48.45552159053836
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 33,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Lann ar C'hrac'h",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Le lavoir est entouré par un muret. En 2026, il est entouré d'une végétation haute mais est en bon état.",
+    "alt-name": "",
+    "src_c1842": false,
+    "sources": "Le lavoir n'est pas représenté sur le plan parcellaire mais l'état de sections décrit les parcelles comme étant de nature \"Pâture et fontaine\" (D2537) et \"Douet\" (D2538,2539 et 2540). Il n'est pas représenté sur le plan de 1910.",
+    "num_cad_1842": "D2537-D2540",
+    "acces": null,
+    "existant_etat": null,
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine étaient entretenus par l'association Poull Ha Feunteun jusqu'en 2015. ",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.088133460881763,
+     48.45390025874361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 35,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Poull Koz",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": null,
+    "alt-name": "Lavoir de Poul Coz",
+    "src_c1842": true,
+    "sources": "A ne pas confondre avec le lavoir de Poull Koz situé près du Kernic.",
+    "num_cad_1842": null,
+    "acces": null,
+    "existant_etat": null,
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.081007931501536,
+     48.455594797531724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 36,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir du Prat",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir se trouve à proximité immédiate de 3 fontaines situées au-dessus de la plage du Prat.\n",
+    "alt-name": "Lavoir de Feunteun Velen",
+    "src_c1842": true,
+    "sources": "Le lavoir est matérialisé sur le plan parcellaire cadastral de 1842. Il est alimenté par une fontaine elle aussi matérialisée sur le plan.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": "Dans une version du récit de l'arrivée de Saint Pol à Ouessant, le saint aurait débarqué à Porz An Ejen sur la côte sud de l'île. Il aurait demandé aux habitants d'un hameau voisin l'autorisation de s'abreuver, ce qu’ils auraient refusé. Saint-Pol aurait alors maudit la population de la pointe de Feunteun Velen en la privant d'eau potable. Les trois seules fontaines qui auraient échappé à la malédiction sont celles qui surplombent la plage du Prat [Dantec et Le Scouëzec, 2001].\n",
+    "usages": null,
+    "nom-explication": "La fontaine associée au lavoir principale fait partie de l'inventaire toponymique de Madeg et Pondaven (2004) sous le nom \"Feunteun Sant Gwenole\". Il y a plusieurs hypothèses quant à la dénomination \"Feunteun Velen\". Soit il s'agit d'une déformation du mot \"melen\" (jaune en breton) en \"velen\". Soit il s'agirait des fontaines de \"Belen\" devenu \"velen\" du fait de la mutation bretonne qui substitue le \"b\" en \"v\" en référence au dieu celte Belenos (Dantec et Le Scouëzec, 2001). ",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000000320239582",
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir est entretenu par le voisinage.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.098114741824218,
+     48.445008101691926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 38,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir du port",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir se trouve au fond du port de Lampaul, il est adjacent au ruisseau qui s'écoule depuis l'un des deux vallons principaux d'Ouessant.",
+    "alt-name": "",
+    "src_c1842": false,
+    "sources": "Le lavoir et la fontaine sont représentés sur le plan de 1910.",
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": "",
+    "usages": "",
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p59862027-52c4-4247-9ef4-7f68ec269471;c157.89/-23.64/30;m17.81/48.45585/-5.095737;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par l'association Le Petit Patrimoine ouessantin.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.095716144379507,
+     48.45577491675642
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 39,
+    "type": "lavoir_puits",
+    "source": "Poull Ha Feunteun, JY Tual",
+    "nom": "Lavoir de \"la-sans-fil\"",
+    "precision_geom": "exacte",
+    "statut": "détruit",
+    "src_p1910": false,
+    "description": "Le lavoir a été construit avec le bâtiment situé le plus à l'Est du site de la station TSF. Le bâtiment comprenait également une citerne de 90m3. Un puits se trouvait au pignon du bâtiment le plus à l'Ouest de la station. Une pompe permettait de récupérer de l'eau. Le lavoir a été détruit avec le bâtiment.",
+    "alt-name": "",
+    "src_c1842": false,
+    "sources": "Le lavoir est représenté, sans être légendé, sur le plan de la station TSF datant de 1929. Il est visible pour la dernière fois sur les photographies aériennes de 1963.",
+    "num_cad_1842": null,
+    "acces": null,
+    "existant_etat": null,
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.088475416472033,
+     48.456756318353484
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 41,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Poull Brag",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "",
+    "alt-name": "Lavoir de Poulbrac",
+    "src_c1842": false,
+    "sources": "Le plan parcellaire de 1842 ne représente ni lavoir ni fontaine. Le lavoir a été ajouté à la base de données topographiques de l'IGN en 2015.",
+    "num_cad_1842": "E1061",
+    "acces": "Terrain privé, visible depuis la route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;pacef66d0-d5f5-4e57-ac5f-2607b1f731ce;c85.42/-4.06/65;m17.24/48.460493/-5.094153;vd;udefault",
+    "identifiant_bdtopo": "PAIHYDRO0000000351745155",
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine se trouvent sur un terrain privé. Ils sont entretenus par le propriétaire.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.093767326460378,
+     48.460523576166956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 45,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Pount Salaün",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": null,
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Une pièce d'eau est visible sur le plan parcellaire de 1842. Aucune précision sur le type de pièce d'eau n'est apportée par le registre d'état de sections qui indique une pâture mais le nom de la parcelle est \"Ar Poul\". Le lavoir n'est pas représenté sur le plan de 1910. Il est visible sur les photos aériennes anciennes et actuelles.",
+    "num_cad_1842": "P1275",
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;pc0555cb0-f842-4bd8-b6c2-55e86fb3b666;c110.66/-2.97/30;m17/48.462511/-5.072989;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir est entretenu par l'association Le Petit Patrimoine ouessantin.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.073274636492848,
+     48.462669433205136
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 47,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Feunteun Ven (?)",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Ce lavoir est situé à proximité immédiate de la décheterie. Le lavoir est rectangulaire avec des margelles. Il est enclos. Il possède deux entrées, une qui donne au sud et l'autre à l'ouest. La fontaine, s'il y en a une, n'a pas été trouvée. En avril 2026, les lieux sont enfrichés mais accessibles.",
+    "alt-name": "Lavoir de la décheterie",
+    "src_c1842": true,
+    "sources": "Deux pièces d'eau sont visibles sur le plan parcellaire de 1842. Le lavoir actuel se situe entre ces deux éléments. La nature des pièces d'eau n'est pas précisée dans le registre d'état de sections. La toponymie du secteur dans le cadastre de 1842 rappelle la présence d'une fontaine : \"Prat bras feunteun\", \"Liorsou feunteun ven\", \"Prat bian feunteun ven\" ou encore \"Mez feunteun ven\". Un symbole de lavoir figure sur le plan de 1910. Le lavoir est visible sur photographies aériennes anciennes et actuelles. Il a été ajouté à la base de données topographiques de l'IGN en 2021 en tant que \"Point d'eau\".",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000002245399740",
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Les abords ont été entretenus par le personnel.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.066793726846876,
+     48.466110645197034
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 48,
+    "type": "lavoir_fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Poull Bridic",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Il s'agissait d'un ensemble composé d'un lavoir et de trois fontaines qui surplombaient la grève. Le lavoir et la fontaine adjacente (quelques mètres à l'ouest) ont été détruits par une tempête à la fin des années 2000. Les margelles sont encore visibles parmi les galets.",
+    "alt-name": "Poull Brigid (Dantec et Le Scouëzec, 2001)",
+    "src_c1842": true,
+    "sources": "Un doué (ou une mare ou lavoir) dont l'eau se déverse dans la grève est visible sur le plan parcellaire de 1842. Le lavoir a été ajouté à la base de données topographiques de l'IGN en 2015.",
+    "num_cad_1842": "B808",
+    "acces": "Libre",
+    "existant_etat": "en ruines",
+    "legendes": null,
+    "usages": "",
+    "nom-explication": "D'après Dantec et Le Scouëzec (2001), le nom \"Poull Brigid\" rappellerait la déesse des Celtes occidentaux, Brigitte.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000000349906572",
+    "natura2000": true,
+    "environnement": "Présence de Rumex rupestris, aussi appelé Oseille des rochers, plante endémique de l'Ouest européen, strictement protégée au niveau national et communautaire.",
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.114860550650922,
+     48.4637893729986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 49,
+    "type": "lavoir en bordure de greve",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Pors Kinzy",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Petit lavoir maçonné qui servait principalement au nettoyage de la laine. Il se trouve immédiatement sur le chemin côtier.",
+    "alt-name": "Lavoir de Pors Guinzy, Lavoir de Porz Kizi",
+    "src_c1842": true,
+    "sources": "Plusieurs mares sont représentées sur le plan de 1842 et décrites comme telles dans le registre d'état de sections associé. Sur le plan de 1910, un figuré indique une source ou un espace en eau à cet endroit.",
+    "num_cad_1842": "F312,313,316,317,320-322",
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "\"Pors Guinzy\" (aussi orthographié \"Porz Kizi\" [Madeg et Pondaven, 2004] et \"Porz Kinzi\") est le nom de l'anse surplombée par le lavoir. La grève (et partie de l'anse) dans laquelle se déverse l'eau du lavoir est nommée \"Aod ar Feunteun\" [Madeg et Pondaven, 2004].",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.095274917974534,
+     48.472812060010405
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 52,
+    "type": "lavoir en bordure de greve",
+    "source": "Poull Ha Feunteun",
+    "nom": "Lavoir de Kejou",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Le lavoir est situé en amont de la plage de Kejou. Il est régulièrement rempli avec des galets, des algues et des déchets (flottants de la mer) poussés par les vagues. ",
+    "alt-name": "",
+    "src_c1842": false,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "dégradé",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p3961eff0-23f5-4f75-9207-11edde0cdb5c;c232.61/-24.82/30;m17/48.450349/-5.091729;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir a été nettoyé par des voisins et par des bénévoles de plusieurs associations, notamment à l'occasion des opérations de ramassage des déchets sur les plages de l'île.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.091993731406335,
+     48.45022696944141
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 53,
+    "type": "lavoir en bordure de greve",
+    "source": "Poull Ha Feunteun",
+    "nom": "Poull An Naroudin",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Le lavoir est situé dans la grève, sous le niveau du zéro hydrographique. Il est donc recouvert à marée haute. Il est assez dégradé mais les margelles sont encore visibles. Les pierres sont en partie couvertes d'algues. L'accès à la grève n'est pas possible, dangereux.",
+    "alt-name": "Lavoir de Nerodin",
+    "src_c1842": false,
+    "sources": "",
+    "num_cad_1842": "",
+    "acces": "Inaccessible ! Le point visible dans la carte est situé sur le chemin",
+    "existant_etat": "dégradé",
+    "legendes": null,
+    "usages": "",
+    "nom-explication": "\"Nerodin\"/\"Naroudin\" est le nom du hameau composé de quelques maisons qui surplombe immédiatement la grève.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false,
+    "real_geom": [
+     -5.09475094739875,
+     48.44831854838778
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.09497077,
+     48.44806469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 57,
+    "type": "fontaine",
+    "source": "Solenn (terrain)",
+    "nom": "Fontaine de Keranchas (Nord)",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Petite fontaine encastrée dans le talus, située au bord d'un chemin vicinal qui se termine quelques mètres plus loin vers l'ouest.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "\"Keranchas\" est le nom du hameau situé au sud et à l'est de la fontaine.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.096306657200447,
+     48.46986107690956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 58,
+    "type": "aiguade",
+    "source": "Solenn (terrain)",
+    "nom": "Feunteun Willerm",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Cette aiguade (réserve d'eau) maçonnée est située à flanc de falaise et alimentée par les sources qui s'écoulent le long de celle-ci. \n\nL'accès n'est pas possible, mais l'aiguade est visible depuis le chemin côtier situé à l'ouest de la grève.",
+    "alt-name": "Fontaine Saint-Guilhem",
+    "src_c1842": false,
+    "sources": "Plusieurs informations contradictoires existent quant à l'origine de cette aiguade : elle aurait été construite soit vers 1904-1911, lors de la construction du phare de la Jument, soit en 1862, lors de la construction du fort voisin [Madeg et Pondaven, 1999]. Nous cherchons davantage d'informations sourcées à ce sujet.",
+    "num_cad_1842": null,
+    "acces": "Inaccessible ! Le point visible dans la carte est situé sur le chemin",
+    "existant_etat": "en état",
+    "legendes": "L'eau de la source associée avait la réputation de guérir les problèmes oculaires (Péron, 1985 ; Moigne, 1986 ; Madeg et Pondaven, 1999).",
+    "usages": "",
+    "nom-explication": "Le nom \"Feunteun Willerm\" a été recensé par [Madeg et Pondaven, 2004].",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null,
+    "real_geom": [
+     -5.126783223998582,
+     48.45038744841103
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.12705841,
+     48.45030097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 59,
+    "type": "lavoir_fontaine",
+    "source": "JY Tual",
+    "nom": "Lavoir du haut du Bourg",
+    "precision_geom": "exacte",
+    "statut": "détruit",
+    "src_p1910": false,
+    "description": "Le lavoir était protégé par un toit dont l'ancrage au mur est toujours visible à côté de l'office du tourisme.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": null,
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p3344f613-232c-42de-aa60-80dfea36355a;c0.02/-3.51/47;m17.24/48.457521/-5.096132;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.096155016952654,
+     48.45760705048762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 60,
+    "type": "fontaine",
+    "source": "Dantec et Le Scouëzec (2001)",
+    "nom": "Fontaine de Stang Laedron",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Il s'agit d'une fontaine visible en haut de la grève. Le ruisseau qui s'y écoulait a été dévié par des éboulements de galets. ",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "En 1937, Noël Spéranze indique que \"tout contre la fin du sentier, un lavoir est aménagé, où les îliennes viennent, en été, depuis Kerskao, laver le linge.\" Un doué a donc peut-être existé dans la grève dans la première moitié du XXe siècle à proximité de la fontaine.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "dégradé",
+    "legendes": "",
+    "usages": "D'après [Dantec et Le Scouëzec, 2001], les habitants utilisaient l'eau de la fontaine pour nettoyer la laine. Une habitante se souvient d'avoir bu l'eau de cette fontaine quand elle était enfant. ",
+    "nom-explication": "\"Stang Laedron\" est le nom de la petite vallée qui débouche sur cette grève. Madeg et Pondaven mentionnent un lavoir ou un doué (\"ar poull\") dans leur relevé des toponymes du littoral en 2004.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.055403468842647,
+     48.45513816219898
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 61,
+    "type": "lavoir en bordure de greve",
+    "source": "Solenn (terrain)",
+    "nom": "Lavoir de bord de grève de Porz Guéguen",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Doué reconstruit d'après une carte postale datant du début du XXe siècle. Les travaux ont été réalisés par l'association Poull Ha Feunteun en 2010.",
+    "alt-name": "Lavoir de bord de grève de Porz Guéguen",
+    "src_c1842": false,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "rénové",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;pc99b953a-3826-4f18-bc69-c19330a088b5;c239.09/-10.12/30;m17/48.462213/-5.120232;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.120476265826342,
+     48.461866417230844
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 66,
+    "type": "lavoir",
+    "source": "OSM et photo aérienne 1965-1980",
+    "nom": "Lavoir de Poull Koz",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "Le lavoir est situé en contrebas de la route.",
+    "alt-name": "Lavoir de Kerhéré",
+    "src_c1842": false,
+    "sources": "Le lavoir n'est pas représenté sur le plan parcellaire cadastral de 1842.  Il est indiqué sur le plan d'ensemble de 1910. Il est parfaitement visible sur les photographies aériennes (notamment des années 1960).",
+    "num_cad_1842": "F911",
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "\"Kerhéré\" est le nom du hameau situé à l'ouest du lavoir. Le groupe de parcelles est nommé \"Poul Feunteun Goz\" dans l'état de sections du cadastre de 1842. Le toponyme \"Poull Koz\" était utilisé (entre autres) par les membres de l'association Poull Ha Feunteun. Il ne doit pas être confondu avec le lavoir de \"Poull Koz\" situé côté sud de l'île non loin de Porsguen.",
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p79d0ef95-610e-4d37-93d2-d698122b3233;c299.94/-11.34/30;m17/48.468742/-5.085569;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir de Poull Koz était entretenu par deux familles du quartier. Il était en parfait état au milieu des années 2010. Au printemps 2026, il est envahi par la végétation et est à peine visible depuis la route. Depuis 2026, il est entretenu par l'association Le Petit Patrimoine ouessantin. Plusieurs opérations de nettoyage ont été effectuées en mai et juin, incluant le curetage du canal d'écoulement et le défrichage des abords.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.085640498497355,
+     48.46876854016122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 83,
+    "type": "fontaine",
+    "source": "MNT 1m 2026",
+    "nom": "Fontaine du lavoir de Kadoran",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "La fontaine est indiquée sur le plan parcellaire de 1842 et sur le plan de 1910.",
+    "num_cad_1842": null,
+    "acces": null,
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "Kadoran est le nom de la pointe sur laquelle se trouve la fontaine. Le lavoir et la fontaine sont désignés par le nom breton \"Poull Ar Stivellenn\" [Madeg et Pondaven, 2004].",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par les agents du Parc naturel régional d'Armorique. Jusqu'à 2015, ils étaient entretenus par l'association Poull Ha Feunteun.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.069256204664677,
+     48.47820727700551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 89,
+    "type": "lavoir",
+    "source": "Solenn (terrain)",
+    "nom": "Lavoir du phare du Stiff",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Petit lavoir sans alimentation d'eau (puits ou fontaine) situé dans la cour du phare du Stiff. Il est semblable à de nombreux petits lavoirs privés situés dans des cours ou des jardins d'Ouessant, parfois alimentés par un puits.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "",
+    "num_cad_1842": null,
+    "acces": "Libre, aux heures d'ouverture du musée",
+    "existant_etat": "dégradé",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.057109425602107,
+     48.474682773970564
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 95,
+    "type": "source",
+    "source": "Dantec et Le Scouëzec (2001)",
+    "nom": "Feunteun ar Stankou",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Il s'agit en réalité d'un ensemble d'écoulements d'eau, à flan de falaise, issus de sources situées parallèlement au ruisseau du Stankou. L'eau s'écoule le long des rochers qui ont été lissés par son passage. ",
+    "alt-name": "Fontaine du Stankou",
+    "src_c1842": false,
+    "sources": "",
+    "num_cad_1842": null,
+    "acces": "Accessible mais difficile car situé dans la grève, le point est décallé sur le chemin côtier",
+    "existant_etat": null,
+    "legendes": "Selon la légende, l'eau qui abreuve la source du Stankou proviendrait des Monts-d'Arrée. ",
+    "usages": "Un témoin évoque une fontaine maçonnée qui n'a pas été retrouvée. Des recherches supplémentaires sont nécessaires.",
+    "nom-explication": "Le nom \"Feunteun ar Stankou\" est inventorié dans l'ouvrage sur la toponymie littorale d'Ouessant [Madeg et Pondaven, 2004].",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false,
+    "real_geom": [
+     -5.132313145828351,
+     48.45731478281503
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.13202685,
+     48.45765412
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 97,
+    "type": "fontaine",
+    "source": "Cadastre 1842",
+    "nom": "Fontaine de Paraden",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine est située dans le talus au bord de la route.",
+    "alt-name": "",
+    "src_c1842": true,
+    "sources": "Un petit carré bleu est visible sur le plan parcellaire de 1842 à cet emplacement, qui indique au minimum une source, sinon l'existence de la fontaine. La fontaine est bien visible sur les photographies aériennes de 1963 et de 1975.",
+    "num_cad_1842": "J3312",
+    "acces": "Libre, bord de route",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "Dans le cadastre de 1842, \"Stang ar Feunteun\" est le nom du groupe de parcelles dans lequel se trouve la fontaine.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Ses abords sont peu enfrichés en 2026 mais elle demeure accessible.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.056581398648048,
+     48.459966972104475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 116,
+    "type": "fontaine",
+    "source": "Carte PNRA Cédric",
+    "nom": "Fontaine du Doulou",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine est située en bordure de route. Elle est fermée par une porte grillagée.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p3bd561a2-9e91-4618-93eb-6eb136676c1c;c166.94/-12.26/30;m17.45/48.461501/-5.099686;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.099682041994852,
+     48.46144397443104
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 123,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine de Poull Brag",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Le lavoir et la fontaine se trouvent sur un terrain privé. Ils sont entretenus par le propriétaire.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "Le plan parcellaire de 1842 ne représente ni lavoir ni fontaine. Dans le registre d'état de sections, l'ensemble formé par les parcelles E1059 à E1061 se nomme \"Tal ar Feunteun\", ce qui peut indiquer que la fontaine existait déjà à cette date.",
+    "num_cad_1842": null,
+    "acces": "Terrain privé, visible depuis la route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.093699672097785,
+     48.46065225339362
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 138,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine de Bougue Feunteun",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "La fontaine est située en amont du lavoir, dans un talus.",
+    "alt-name": "",
+    "src_c1842": true,
+    "sources": "Le plan parcellaire de 1842 indique une fontaine et ce qui semble être un doué. Ces éléments ne sont pas évoqués dans le registre d'état de sections. Le plan de 1910 représente une fontaine et un lavoir. La fontaine est visible sur les photographies aériennes anciennes (notamment la campagne de 1963) et récentes. La fontaine a été ajoutée à la base de données topographiques de l'IGN en 2013. ",
+    "num_cad_1842": "G1459",
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "L'anse située directement en aval du lavoir et de la fontaine est nommée \"Bougue Feunteun\" [Madeg et Pondaven, 2004]. ",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": "PAIHYDRO0000000320239588",
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par les agents du Parc naturel régional d'Armorique.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.083198022159874,
+     48.47177161359102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 139,
+    "type": "source",
+    "source": "Madeg et Pondaven",
+    "nom": "Feunteun Sant-Paol",
+    "precision_geom": "approximative",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Source située dans la grève sous la croix de Saint-Pol. Il n'y a pas d'accès possible.",
+    "alt-name": "Feunteun Ar Groaz",
+    "src_c1842": false,
+    "sources": "",
+    "num_cad_1842": null,
+    "acces": "Inaccessible ! Le point visible dans la carte est situé sur le chemin",
+    "existant_etat": "inaccessible",
+    "legendes": "Une des variantes de la légende de Saint Pol indique qu'il serait arrivé sur l'île en accostant dans la grève située sous la croix.",
+    "usages": "Un pardon dédié à Saint Pol avait lieu le 12 mars. Les premières vêpres étaitent chantées à la chapelle de Kerber. Les pèlerins rejoignaient ensuite la croix, située sur la pointe de Pen ar Lann. Certains d'entre eux descendaient dans la grève pour boire l'eau de la source qui aurait des propriétés miraculeuses.",
+    "nom-explication": "La grève se nomme \"Aod Sant Paol\" en breton [Madeg et Pondaven, 2004].",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null,
+    "real_geom": [
+     -5.040584496784576,
+     48.45847836826886
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.04020486,
+     48.45919133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 140,
+    "type": "lavoir_fontaine",
+    "source": "Plan d'ensemble au 10000e de 1910",
+    "nom": "Aod Ar Feunteun (Keller)",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "",
+    "alt-name": "La Fontaine",
+    "src_c1842": true,
+    "sources": "Un doué ou une mare figure sur le plan parcellaire cadastral de 1842. Le lavoir est indiqué sur le plan d'ensemble de 1910.",
+    "num_cad_1842": null,
+    "acces": "Terrain privé",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": "Marie Caye (membre de la famille propriétaire de Keller) indique qu'un lavoir - qui se trouve dans un lieu nommé \"la Fontaine\" - permettait de laver le linge. Le lavoir a été peint par sa mère, Françoise Nasse Laurens (1941-2025), qui a peint la vie sur l'île entre 1963 et 1995 : \"Elle a peint la vie à Keller, la maison, la cuisine, les chambres et le salon avec ses lampes à pétrole. Mais aussi le linge à l’endroit que nous nommons la Fontaine, qui est un petit lavoir comme il y en a tant à Ouessant.\" (Article Ouest France 26-04-2026)",
+    "nom-explication": "La grève adjacente se nomme \"Aod Ar Feunteun\" [Madeg et Pondaven, 2004]. Les habitants de Keller nomment ce lieu \"la Fontaine\".",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.093366995980658,
+     48.478448059222885
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 146,
+    "type": "fontaine",
+    "source": "Breval (terrain)",
+    "nom": "Fontaine du Niou Huella",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Fontaine située dans un mur en bord de route. Le fond est comblé par des sédiments.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.111046814901529,
+     48.461586595139785
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 150,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du lavoir de Porz Guéguen",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine est directement reliée au lavoir qu'elle alimente. Une petite statuette de Sainte Anne se trouve à l'intérieur.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "Le plan d'ensemble de 1910 indique une source à cet endroit.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Comme le lavoir, la fontaine a été entretenue par l'association Poull Ha Feunteun jusqu'à 2014/2025. Une nouvelle barrière a été posée par un membre de l'association Le Petit Patrimoine Ouessantin en 2026.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.120523528067459,
+     48.461102248859255
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 151,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine de Poull Bojer",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine est située à proximité immédiate du lavoir de Poull Bojer.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Le lavoir et la fontaine figurent sur le plan parcellaire de 1842. Ils ne sont pas représentés sur le plan de 1910. La fontaine a été ajoutée à la base de données topographiques de l'IGN en 2015.",
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p31daffab-dd02-4694-8c8a-2400244d2156;c100.89/-30.46/30;m18/48.458283/-5.061261;vd;udefault",
+    "identifiant_bdtopo": "PAIHYDRO0000000351745143",
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par le voisinage.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.06119117321338,
+     48.45828236037788
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 152,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine Saint-Guénolé du Prat",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Fontaine directement adjacente au lavoir du Prat.",
+    "alt-name": "Fontaine du Prat (Ouest)",
+    "src_c1842": true,
+    "sources": "La fontaine figure sur le plan parcellaire cadastral de 1842. Elle alimentait alors un lavoir (ou doué) également visible sur le plan. L'eau semblait ensuite s'écoulait directement dans la grève.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": "Saint-Guénolé aurait vécu en ermite sur la pointe de Feunteun Velen. Une chapelle, aujourd'hui en ruines, lui était consacrée à proximité du hameau du Ru, plus à l'ouest sur la pointe. Un pèlerinage y avait lieu jusqu'au XX^e siècle. \nUne légende raconte sa rivalité supposée avec saint Gildas, qui était établi à Loqueltas, sur la pointe de Pern. Des jets de pierres entre les deux saints depuis leurs chapelles respectives auraient donné lieu à la formation de la Grande Roche (Youc'h Korz), îlot remarquable situé au centre de la baie de Lampaul.",
+    "usages": null,
+    "nom-explication": "\"Feunteun Sant Gwenole\" est le nom breton de la fontaine [Madeg et Pondaven, 2004] en référence à Saint-Guénolé. La petite baie devant la plage du Prat est nommée \"Porz Feunteun\" en breton [Madeg et Pondaven, 2004] en référence à une ou plusieurs fontaines. On retrouve des variantes, en français, de ce nom sur plusieurs cartes anciennes des 18e et 17e siècles (\"Port fontaine\" par exemple).",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "La fontaine est entretenue par le voisinage.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.098082206751245,
+     48.44496380168349
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 153,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du Prat (Est)",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Troisième fontaine associée au lavoir du Prat, reliée à lui par un canal. Elle l'alimente en eau courante.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "La fontaine est représentée sur le plan parcellaire cadastral de 1842. Elle alimentait un doué également matérialisé sur ce plan. Contrairement à aujourd'hui, l'eau issue de cette fontaine semblait se jeter directement dans la grève, sans passer par le lavoir principal.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "La petite baie devant la plage du Prat est nommée \"Porz Feunteun\" en breton [Madeg et Pondaven, 2004] en référence à une ou plusieurs fontaines. On retrouve des variantes, en français, de ce nom sur plusieurs cartes anciennes des 18e et 17e siècles (\"Port fontaine\" par exemple).",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "La fontaine est entretenue par le voisinage.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.097885929806399,
+     48.44505492314007
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 154,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du Prat (centrale)",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Deuxième fontaine du Prat.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "Cette fontaine semble plus récente que les deux fontaines voisines. Elle ne figure pas sur le plan parcellaire cadastral de 1842.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "La petite baie devant la plage du Prat est nommée \"Porz Feunteun\" en breton [Madeg et Pondaven, 2004] en référence à une ou plusieurs fontaines. On retrouve des variantes, en français, de ce nom sur plusieurs cartes anciennes des 18e et 17e siècles (\"Port fontaine\" par exemple).",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "La fontaine est entretenue par le voisinage.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.097999916658953,
+     48.445010956009696
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 155,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du lavoir de Pen ar Lann",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Fontaine située quelques mètres en amont du lavoir de Pen ar Lann.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "D'après le plan cadastral de 1842, la fontaine serait plus récente que l'ensemble formé par le lavoir et l'abreuvoir. La fontaine a été ajoutée à la base de données topographiques de l'IGN en 2015.",
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p431c315c-a0bf-454c-8553-c1c1899d1f01;c136.80/-10.68/55;m18.89/48.4617775/-5.0544307;vd;udefault",
+    "identifiant_bdtopo": "PAIHYDRO0000000351745161",
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.054219816580853,
+     48.4616290154227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 156,
+    "type": "abreuvoir",
+    "source": "Françoise (terrain)",
+    "nom": "Abreuvoir du lavoir de Pen ar Lann",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Abreuvoir situé derrière le lavoir de Pen ar Lann.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "L'abreuvoir pourrait correspondre à l'objet désigné comme une fontaine sur le plan cadastral de 1842.",
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": "Les anciens du quartier (en 2026) se souviennent avoir vu le bétail s'abreuver à cet endroit.",
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.054160464201387,
+     48.461539317622154
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 157,
+    "type": "fontaine",
+    "source": "Françoise (terrain)",
+    "nom": "Fontaine de Lann ar C'hrac'h",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine alimente le lavoir de Lann ar C'hrac'h.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine étaient entretenus par l'association Poull Ha Feunteun jusqu'en 2015.",
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.088123592892802,
+     48.453951158916006
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 158,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du port",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "La fontaine se trouve au pied d'une petite falaise qui surplombe le port. Une niche   située dans le mur de la fontaine a probablement accueilli une statuette par le passé.",
+    "alt-name": "",
+    "src_c1842": false,
+    "sources": "Le lavoir et la fontaine sont représentés sur le plan de 1910.",
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": "L'emplacement de la fontaine, au fond de l'aber, est l'un des lieux présumés de l'arrivée de Saint Pol Aurélien à Ouessant.",
+    "usages": "",
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p59862027-52c4-4247-9ef4-7f68ec269471;c157.89/-23.64/30;m17.81/48.45585/-5.095737;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par l'association Le Petit Patrimoine ouessantin.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.095724568254916,
+     48.455735917459826
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 159,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine de Kerhuel",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "La fontaine irrigue abondamment le lavoir, notamment en hiver.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Terrain privé, visible depuis la route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p1cca4886-5d00-4152-8a83-67f47f3bc088;c125.52/-8.55/30;m17/48.455631/-5.092871;vd;udefault",
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par le voisinage.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.092616293878129,
+     48.4554956149034
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 160,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du Stiff",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": null,
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "Deux rectangles bleus sont visibles à l'emplacement actuel du lavoir sur le plan parcellaire de 1842. La nature n'est pas précisée dans l'état de sections. Le lieu-dit dans le cadastre de 1842 est \"Mez Feunteun ar Stiff\". Les \"mares\" qui se trouvent en amont du lavoir se trouvent à l'emplacement du stockage de gravats (en 2026). Le lavoir est indiqué comme tel sur le plan de 1910. La fontaine a été ajoutée à la base de données topographiques de l'IGN en 2013.",
+    "num_cad_1842": null,
+    "acces": "Libre, bord de route",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "Dans le cadastre de 1842, le lot de parcelles est nommé \"Mez Feunteun ar Stiff\". ",
+    "a_voir": true,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;pf47b87e3-a9a0-4914-ac74-df0276e3b411;c274.14/-9.09/61;m20.12/48.4685514/-5.0591042;vd;udefault",
+    "identifiant_bdtopo": "PAIHYDRO0000000320239579",
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par la municipalité d'Ouessant.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.059324583147306,
+     48.46852364230905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 161,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine de Poull Koz",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine est directement adjacente au lavoir.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "A ne pas confondre avec la fontaine de Poull Koz situé près du hameau du Kernic au Nord de l'île.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.081061402662169,
+     48.45562478389543
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 163,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine de Zourn",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine se trouve un peu en amont du lavoir qu'elle alimente via un canal d'écoulement.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Un doué ou lavoir est représenté sur le plan parcellaire de 1842.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": "D'après Moigne (1986), la ficaire était particulièrement abondante à proximité de la fontaine de Zourn. Ses racines étaient \"utilisées en tisane dans les inflammations des voies\nurinaires\".",
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par l'association.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.076053653312863,
+     48.45621121393275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 167,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du lavoir du Niou Huella",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine alimente le lavoir en eau. Elle est probablement aussi située sur la source qui alimente An Aod Bihan en eau. Elle est reliée au lavoir par un petit canal d'écoulement.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "Une source (au minimum) est visible sur le plan parcellaire de 1842. La fontaine est nettement visible sur les images aériennes de 1963.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "La fontaine est entretenue par l'association Le Petit Patrimoine ouessantin.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.109570578253715,
+     48.46177819758926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 169,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du lavoir de Kergadou",
+    "precision_geom": "exacte",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "La fontaine alimente le lavoir de Kergadou. Elle est reliée au lavoir par un canal d'écoulement long de quelques mètres.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "\"Kergadou\" est le nom du village situé au sud de la fontaine et du lavoir. Le groupe de parcelles où se trouve la fontaine se nomme \"Quichen ar Feunteun\" dans le cadastre ancien. Deux groupes de parcelles adjacents y font aussi référence : \"Liors ar Feunteun\" et \"Liors Quichen ar Feunteun\".\n",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": "Le canal a été nettoyé par l'association Le Petit Patrimoine ouessantin en 2026 et une nouvelle barrière a été posée pour fermer la fontaine.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.100608824252391,
+     48.46798137354708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 171,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du lavoir de Kermeïn Nord (Liors ar Prat)",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "La fontaine est visible sous la végétation. Elle alimentait un lavoir très dégradé en 2026, probablement comblé par des sédiments.",
+    "alt-name": "",
+    "src_c1842": true,
+    "sources": "",
+    "num_cad_1842": "Q1989,Q2075,Q2076",
+    "acces": "Libre",
+    "existant_etat": "dégradé",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.087692631077724,
+     48.45882586685615
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 173,
+    "type": "fontaine",
+    "source": "Françoise (terrain)",
+    "nom": "Fontaine de Stang Ar Stiff",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "La fontaine alimente le lavoir de Stang Ar Stiff via un canal d'écoulement.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "La fontaine est visible sur les photographies aériennes de 1963.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.061494441515897,
+     48.46991940923236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 174,
+    "type": "fontaine",
+    "source": "Françoise (terrain)",
+    "nom": "Fontaine de Stang Pen ar Lann",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine et une source sont visibles en contrebas de la route.",
+    "alt-name": null,
+    "src_c1842": true,
+    "sources": "La fontaine est matérialisée sur le plan parcellaire de 1842. Elle se trouve dans l'emprise de la route, en dehors des parcelles.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en état",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.053402295718575,
+     48.45957853422197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 180,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du lavoir de Pount Salaün",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "La fontaine alimente le lavoir adjacent en eau. Elle a fait l'objet d'un entretien pendant l'été 2026.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": "La fontaine est visible sur les photographies aériennes de 1963 ainsi que le canal d'écoulement qui conduit l'eau au lavoir.",
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "entretenu",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "La fontaine est entretenue par l'association Le Petit Patrimoine ouessantin.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.073293521312835,
+     48.46264515163686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 182,
+    "type": "fontaine",
+    "source": "Poull Ha Feunteun",
+    "nom": "Fontaine du lavoir du Cléguer",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": true,
+    "description": "La fontaine alimente le lavoir voisin. Elle comprend une partie toujours alimenté en eau ainsi qu'un petit bassin rempli plutôt en hiver. Il y a une statuette religieuse dans la fontaine.",
+    "alt-name": "",
+    "src_c1842": true,
+    "sources": "Une fontaine et une succession de petites mares figurent sur le plan parcellaire de 1842. L'état de sections ne donne pas de détails. Ce point est désigné comme une \"Source\" sur le plan de 1910.",
+    "num_cad_1842": "",
+    "acces": "Libre, difficile",
+    "existant_etat": "dégradé",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": false,
+    "environnement": null,
+    "entretien": "Le lavoir et la fontaine sont entretenus par l'association Le Petit Patrimoine ouessantin ainsi que par le voisinage depuis 2026.",
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.068477727639247,
+     48.45786519807742
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 183,
+    "type": "source",
+    "source": "Françoise (terrain)",
+    "nom": "Source de Stang Pen ar Lann",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "Source adjacente à la fontaine de Stang Pen ar Lann. En période humide, l'eau s'écoule vers la vallée et vers la fontaine.",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Libre, difficile",
+    "existant_etat": "dégradé",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": null,
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.053400704981542,
+     48.459543430450616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 184,
+    "type": "fontaine",
+    "source": "Solenn (terrain)",
+    "nom": "Fontaine du lavoir de Poull Bridig",
+    "precision_geom": "exacte",
+    "statut": "détruit",
+    "src_p1910": false,
+    "description": "La fontaine alimentait le lavoir de Poull Bridig. Elle a été détruite en même temps que le lavoir à la suite de tempêtes à la fin des années 2010. La pierre sommitale est toujours visible sur place. Deux autres fontaines étaient situées à proximité du lavoir [Dantec et Le Scouëzec (2001)]. L'une était située quelques mètres en amont du lavoir et est décrite comme bouchée ; l'autre était probablement une source située dans un muret de pierres immédiatement collé aux margelles du lavoir côté sud. ",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": "en ruines",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "La grève adjacente est nommée \"Porz Bridig\" (aussi orthographié \"Porz Bridic\"). D'après Dantec et Le Scouëzec (2001), le lavoir est nommé \"Poull Brigid\" en référence à la déesse des Celtes occidentaux, Brigitte.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": "Présence de Rumex rupestris, aussi appelé Oseille des rochers, plante endémique de l'Ouest européen, strictement protégée au niveau national et communautaire.",
+    "entretien": null,
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.11493069611781,
+     48.46379870692683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 189,
+    "type": "fontaine",
+    "source": "Solenn (terrain)",
+    "nom": "Fontaine de Yusin",
+    "precision_geom": "approximative",
+    "statut": "détruit",
+    "src_p1910": false,
+    "description": "Une fontaine se trouvait en amont de la plage de Yusin. Sa position exacte est à préciser. Elle a probablement été détruite à la suite des opérations de dépollution de la marée noire causée par le naufrage de l'Olympic Bravery en 1976. ",
+    "alt-name": null,
+    "src_c1842": false,
+    "sources": null,
+    "num_cad_1842": null,
+    "acces": "Libre",
+    "existant_etat": null,
+    "legendes": null,
+    "usages": "Plusieurs ouessantins se souviennent de la fontaine. L'un d'entre eux se souvient d'y avoir vu des anguilles. Un autre se souvient d'avoir bu l'eau de la fontaine.",
+    "nom-explication": "\"Yusin\" est le nom de l'anse.",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": false
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.106166608986815,
+     48.47066038733386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 191,
+    "type": "fontaine",
+    "source": "Françoise (terrain)",
+    "nom": "Fontaine de Touroues",
+    "precision_geom": "affinée",
+    "statut": "existant",
+    "src_p1910": false,
+    "description": "La fontaine est très large, recouverte par une large pierre plate. Elle est asséchée et comblée lors de sa redécouverte en novembre 2026. Une saulaie s'est développée dans cette parcelle.",
+    "alt-name": "Fontaine de Touroues Liors ar Prat",
+    "src_c1842": false,
+    "sources": "La fontaine n'est visible sur aucune carte ancienne.",
+    "num_cad_1842": "G-2435",
+    "acces": "Libre",
+    "existant_etat": "dégradé",
+    "legendes": null,
+    "usages": null,
+    "nom-explication": "Touroues est le nom du lieu-dit dans le cadastre (ancien et actuel). Dans le registre d'états de sections de 1842, le nom du groupe de parcelles allant de G-2435 à G-2439 est \"Liors ar Prat\".",
+    "a_voir": true,
+    "panoramax": null,
+    "identifiant_bdtopo": null,
+    "natura2000": true,
+    "environnement": null,
+    "entretien": null,
+    "ne_pas_compter": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.073579839984015,
+     48.472494622648185
+    ]
+   }
+  }
+ ]
+}

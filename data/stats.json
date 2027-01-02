@@ -1,0 +1,141 @@
+{
+ "type": [
+  {
+   "label": "fontaine",
+   "aVoir": 32,
+   "autres": 27
+  },
+  {
+   "label": "lavoir_fontaine",
+   "aVoir": 23,
+   "autres": 20
+  },
+  {
+   "label": "lavoir",
+   "aVoir": 6,
+   "autres": 18
+  },
+  {
+   "label": "lavoir_puits",
+   "aVoir": 1,
+   "autres": 7
+  },
+  {
+   "label": "lavoir en bordure de greve",
+   "aVoir": 4,
+   "autres": 3
+  },
+  {
+   "label": "mare",
+   "aVoir": 0,
+   "autres": 9
+  },
+  {
+   "label": "aiguade",
+   "aVoir": 1,
+   "autres": 0
+  },
+  {
+   "label": "source",
+   "aVoir": 3,
+   "autres": 4
+  },
+  {
+   "label": "routoir",
+   "aVoir": 0,
+   "autres": 4
+  },
+  {
+   "label": "doué",
+   "aVoir": 0,
+   "autres": 1
+  },
+  {
+   "label": "abreuvoir",
+   "aVoir": 1,
+   "autres": 0
+  }
+ ],
+ "statut": [
+  {
+   "label": "existant",
+   "aVoir": 66,
+   "autres": 59
+  },
+  {
+   "label": "à déterminer, détruit ?",
+   "aVoir": 0,
+   "autres": 3
+  },
+  {
+   "label": "à déterminer, trace ancienne",
+   "aVoir": 0,
+   "autres": 2
+  },
+  {
+   "label": "détruit",
+   "aVoir": 5,
+   "autres": 5
+  },
+  {
+   "label": "à déterminer",
+   "aVoir": 0,
+   "autres": 21
+  },
+  {
+   "label": "traces, en ruines",
+   "aVoir": 0,
+   "autres": 3
+  }
+ ],
+ "precision": [
+  {
+   "label": "exacte",
+   "aVoir": 54,
+   "autres": 39
+  },
+  {
+   "label": "affinée",
+   "aVoir": 15,
+   "autres": 41
+  },
+  {
+   "label": "très imprécise (10ènes de mètres)",
+   "aVoir": 0,
+   "autres": 1
+  },
+  {
+   "label": "approximative",
+   "aVoir": 2,
+   "autres": 11
+  },
+  {
+   "label": "Inconnu",
+   "aVoir": 0,
+   "autres": 1
+  }
+ ],
+ "source": [
+  {
+   "label": "Cadastre 1842",
+   "aVoir": 34,
+   "autres": 44
+  },
+  {
+   "label": "Plan 1910",
+   "aVoir": 32,
+   "autres": 32
+  },
+  {
+   "label": "Carte de Poull Ha Feunteun",
+   "aVoir": 49,
+   "autres": 35
+  },
+  {
+   "label": "BD TOPO IGN",
+   "aVoir": 18,
+   "autres": 4
+  }
+ ],
+ "total": 164
+}

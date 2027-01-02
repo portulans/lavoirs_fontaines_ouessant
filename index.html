@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Lavoirs et fontaines d'Ouessant</title>
+	<meta name="description" content="Carte interactive des lavoirs, fontaines et puits de l'île d'Ouessant : localisation, photos, histoire, usages et état de ce petit patrimoine de l'eau.">
+	<link rel="canonical" href="https://www.petitpatrimoineouessant.fr/">
+	<!-- Aperçu lors du partage d'un lien (réseaux sociaux, messageries). Les adresses relatives
+	     (canonical, og:url, og:image) sont rendues absolues par scripts/make-public-version.py. -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Lavoirs et fontaines d'Ouessant">
+	<meta property="og:locale" content="fr_FR">
+	<meta property="og:title" content="Lavoirs et fontaines d'Ouessant">
+	<meta property="og:description" content="Carte interactive des lavoirs, fontaines et puits de l'île d'Ouessant : localisation, photos, histoire, usages et état de ce petit patrimoine de l'eau.">
+	<meta property="og:url" content="https://www.petitpatrimoineouessant.fr/">
+	<meta property="og:image" content="https://www.petitpatrimoineouessant.fr/assets/partage.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Le lavoir de Kergadou à Ouessant : bassin en pierre entouré d'herbe">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+	<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+	<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+	<link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="./libs/leaflet/leaflet@1.9.4.css">
+	<link rel="stylesheet" href="./libs/advanced-layers-control/advanced-layers-control.css">
+	<link rel="stylesheet" href="./libs/brunob-leaflet.fullscreen-a58c636/Control.FullScreen.css">
+	<link rel="stylesheet" href="style.css">
+	<script src="./libs/leaflet/dist/leaflet-src.js"></script>
+	<script src="./libs/advanced-layers-control/advanced-layers-control.js"></script>
+	<link rel="stylesheet" href="./libs/leaflet.locatecontrol/L.Control.Locate.min@0.82.0.css" />
+    <script src="./libs/leaflet.locatecontrol/L.Control.Locate.min.js"></script>
+	<script src="./libs/brunob-leaflet.fullscreen-a58c636/Control.FullScreen.js"></script>
+	<script src="./libs/markerclusters/Leaflet.markercluster-1.1.0/Leaflet.markercluster-1.1.0/dist/leaflet.markercluster.js"></script>
+	<link rel="stylesheet" href="./libs/markerclusters/Leaflet.markercluster-1.1.0/Leaflet.markercluster-1.1.0/dist/MarkerCluster.Default.css" />
+</head>
+<body class="app" data-site="public" data-version="publique">
+	<header class="site-header">
+		<h1 class="site-title">
+			<svg class="site-title__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c-3.2 4.3-6 7.7-6 11a6 6 0 0 0 12 0c0-3.3-2.8-6.7-6-11z" fill="currentColor"/></svg>
+			Lavoirs et fontaines d'Ouessant
+		</h1>
+		<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="header-menu" aria-label="Ouvrir le menu">
+			<span class="menu-toggle__bar" aria-hidden="true"></span>
+			<span class="menu-toggle__bar" aria-hidden="true"></span>
+			<span class="menu-toggle__bar" aria-hidden="true"></span>
+		</button>
+		<nav class="header-nav" id="header-menu" aria-label="Pages">
+			<a class="header-nav__link" href="index.html" aria-current="page">Carte</a>
+			<a class="header-nav__link" href="donnees.html">Sources et production de l'inventaire</a>
+			<a class="header-nav__link" href="association.html">Association</a>
+			<button type="button" class="header-nav__link header-nav__about" data-open-about>À propos</button>
+		</nav>
+		<div class="header-actions">
+			<span id="results-count" class="results-count" aria-live="polite"></span>
+			<span class="header-date">Mise à jour : <span id="date-maj">24 mars 2026 à 21h44</span></span>
+			<button type="button" class="header-link" data-open-about>À propos</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="map-layout" aria-label="Carte des lavoirs et fontaines">
+				<div class="map-toolbar-shell">
+					<button
+						type="button"
+						id="filters-toggle"
+						class="filters-toggle"
+						aria-controls="map-toolbar"
+						aria-expanded="false"
+						aria-label="Afficher les filtres"
+					>
+						<span class="filters-toggle__label">Afficher les filtres</span>
+					</button>
+				<form class="map-toolbar" id="map-toolbar" aria-label="Filtres des points" onsubmit="return false;">
+					<label class="toolbar-field toolbar-field--search" for="search-toponym">
+						<span class="visually-hidden">Rechercher</span>
+						<svg class="toolbar-field__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+						<input type="search" id="search-toponym" placeholder="Nom ou toponyme…" autocomplete="off">
+					</label>
+					<label class="toolbar-field toolbar-field--id" for="search-id">
+						<span class="visually-hidden">Filtrer par identifiant</span>
+						<input type="search" id="search-id" placeholder="N° / ID" autocomplete="off">
+					</label>
+					<span class="toolbar-sep" aria-hidden="true"></span>
+					<div class="toolbar-field toolbar-field--multi">
+						<details id="filter-type" class="type-dropdown" role="group" aria-label="Filtrer par type">
+							<summary class="type-dropdown__summary">
+								<span class="chip-label">Type</span>
+								<span id="filter-type-summary">Tous</span>
+							</summary>
+							<div class="type-dropdown__panel">
+								<label class="checkbox-option checkbox-option--all" for="filter-type-all">
+									<input type="checkbox" id="filter-type-all" checked>
+									<span>Tous</span>
+								</label>
+								<div id="filter-type-options" class="type-dropdown__options"></div>
+							</div>
+						</details>
+					</div>
+					<div class="toolbar-field toolbar-field--multi">
+						<details id="filter-status" class="type-dropdown" role="group" aria-label="Filtrer par statut">
+							<summary class="type-dropdown__summary"><span class="chip-label">Statut</span><span id="filter-status-summary">Tous</span></summary>
+							<div class="type-dropdown__panel">
+								<label class="checkbox-option checkbox-option--all" for="filter-status-all">
+									<input type="checkbox" id="filter-status-all" checked>
+									<span>Tous</span>
+								</label>
+								<div id="filter-status-options" class="type-dropdown__options"></div>
+							</div>
+						</details>
+					</div>
+					<div class="toolbar-field toolbar-field--multi">
+						<details id="filter-etat" class="type-dropdown" role="group" aria-label="Filtrer par état de conservation">
+							<summary class="type-dropdown__summary"><span class="chip-label">État</span><span id="filter-etat-summary">Tous</span></summary>
+							<div class="type-dropdown__panel">
+								<label class="checkbox-option checkbox-option--all" for="filter-etat-all">
+									<input type="checkbox" id="filter-etat-all" checked>
+									<span>Tous</span>
+								</label>
+								<div id="filter-etat-options" class="type-dropdown__options"></div>
+							</div>
+						</details>
+					</div>
+					<div class="toolbar-field toolbar-field--multi">
+						<details id="filter-precision" class="type-dropdown" role="group" aria-label="Filtrer par précision de localisation">
+							<summary class="type-dropdown__summary"><span class="chip-label">Précision</span><span id="filter-precision-summary">Tous</span></summary>
+							<div class="type-dropdown__panel">
+								<label class="checkbox-option checkbox-option--all" for="filter-precision-all">
+									<input type="checkbox" id="filter-precision-all" checked>
+									<span>Tous</span>
+								</label>
+								<div id="filter-precision-options" class="type-dropdown__options"></div>
+							</div>
+						</details>
+					</div>
+					<div class="toolbar-field toolbar-field--multi">
+						<details id="filter-acces" class="type-dropdown" role="group" aria-label="Filtrer par accessibilité">
+							<summary class="type-dropdown__summary"><span class="chip-label">Accès</span><span id="filter-acces-summary">Tous</span></summary>
+							<div class="type-dropdown__panel">
+								<label class="checkbox-option checkbox-option--all" for="filter-acces-all">
+									<input type="checkbox" id="filter-acces-all" checked>
+									<span>Tous</span>
+								</label>
+								<div id="filter-acces-options" class="type-dropdown__options"></div>
+							</div>
+						</details>
+					</div>
+					<div class="toolbar-field toolbar-field--multi">
+						<details id="filter-sources" class="type-dropdown" role="group" aria-label="Filtrer par sources historiques">
+							<summary class="type-dropdown__summary"><span class="chip-label">Sources</span><span id="filter-sources-summary">Tous</span></summary>
+							<div class="type-dropdown__panel">
+								<label class="checkbox-option checkbox-option--all" for="filter-sources-all">
+									<input type="checkbox" id="filter-sources-all" checked>
+									<span>Tous</span>
+								</label>
+								<div id="filter-sources-options" class="type-dropdown__options"></div>
+							</div>
+						</details>
+					</div>
+					<div class="toolbar-field toolbar-field--multi">
+						<details id="filter-images" class="type-dropdown" role="group" aria-label="Filtrer par médias">
+							<summary class="type-dropdown__summary"><span class="chip-label">Médias</span><span id="filter-images-summary">Tous</span></summary>
+							<div class="type-dropdown__panel">
+								<label class="checkbox-option checkbox-option--all" for="filter-images-all">
+									<input type="checkbox" id="filter-images-all" checked>
+									<span>Tous</span>
+								</label>
+								<div id="filter-images-options" class="type-dropdown__options"></div>
+							</div>
+						</details>
+					</div>
+					<button type="button" id="filters-reset" class="filters-reset">Réinitialiser</button>
+				</form>
+				</div>
+
+			<div class="map-column" id="map-column">
+				<div id="map" aria-label="Carte interactive"></div>
+
+				<details class="map-legend-card">
+					<summary class="map-legend-card__summary">Légende</summary>
+					<label class="map-legend-card__mode" for="color-mode">
+						<span>Couleur selon</span>
+						<select id="color-mode">
+							<option value="status">le statut</option>
+							<option value="type">le type</option>
+							<option value="precision" selected>la précision</option>
+						</select>
+					</label>
+					<div id="map-legend" class="map-legend"></div>
+				</details>
+			</div>
+
+			<div class="panel-column">
+				<aside class="info-panel" id="info-panel" aria-live="polite">
+
+					<!-- État par défaut : à propos (visible tant qu'aucun point n'est sélectionné) -->
+					<section class="panel-about" id="panel-about" aria-label="À propos de la carte">
+						<h2>À propos</h2>
+						<div class="contenu"><p><b>A la découverte des lavoirs et fontaines de l&#39;île d&#39;Ouessant !</b></p>
+<p><strong>83 lavoirs</strong> et <strong>59 fontaines</strong> ont été inventoriés à ce jour à Ouessant. Nombre d&#39;entre eux existent toujours, certains ont disparu. </p>
+<p>Cette application vous invite à découvrir les lavoirs et fontaines de l&#39;île situés dans l&#39;espace publique ou nettement visibles depuis celui-ci. </p>
+<p>Les éléments situés dans des zones dangereuses, embroussaillées ou dans des jardins ne sont pas affichés.</p>
+<p>Quelques puits remarquables situés en bord de route sont également référencés dans l&#39;application. Un inventaire est en cours de création !</p>
+<blockquote>
+<blockquote>
+<p>Les lavoirs et fontaines peuvent être des endroits dangereux. <b>Les enfants sont sous la responsabilité de leurs parents et ne doivent pas être laissés sans surveillance.</b></p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>Cet inventaire peut comporter des erreurs et des lacunes. Il a vocation a être enrichi au fil du temps. Vous pouvez nous écrire à l&#39;adresse <a href="lepetitpatrimoineouessantin@gmail.com">lepetitpatrimoineouessantin@gmail.com</a> pour y contribuer à votre tour. Par ailleurs, n&#39;hésitez pas à nous contacter si vous possédez un puits dans votre jardin (à Ouessant uniquement) ou des photos des lavoirs, fontaines, etc.</p>
+</blockquote>
+<blockquote>
+<p>L&#39;inventaire des lavoirs et fontaines, partiellement visible dans cette application, est publié sous licence Creative Commons CC BY-NC-SA 4.0 (Attribution - Partage dans les mêmes conditions - Usage non commercial). Il sera accessible à partir du lundi 4 janvier 2027 pour un usage scientifique : @adresseDOIavenir.</p>
+</blockquote></div>
+						<p class="panel-about__hint">
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.5L10 19z" fill="currentColor"/></svg>
+							Cliquez sur un point de la carte pour afficher sa fiche.
+						</p>
+						<a class="panel-about__more" href="donnees.html">Sources, production des données et bibliographie →</a>
+						<button type="button" class="panel-about__more" data-open-about>Contributeurs et remerciements →</button>
+						<a class="panel-about__more" href="association.html">L'association <i>Le Petit Patrimoine ouessantin</i> →</a>
+						<div class="contenu panel-about__credits"><p>Solenn Tual / Le Petit Patrimoine Ouessantin. 2026. Application publiée sous licence CC BY-NC-SA 4.0. <a href="mailto:solenntual.pro@gmail.com">Contact (appli)</a>.<br>
+<a href="mentions-legales.html">Mentions légales et données personnelles</a></p></div>
+					</section>
+
+					<!-- État sélection : fiche du point -->
+					<div class="panel-details" id="panel-details">
+					<!-- Ligne du haut : retour + actions (laisse toute la largeur au nom du point) -->
+					<div class="panel-topbar">
+						<button type="button" id="panel-back" class="panel-back">← À propos</button>
+						<div class="panel-actions">
+							<button type="button" id="share-button" class="share-button" aria-label="Copier le lien du point" title="Copier le lien du point">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<circle cx="18" cy="5" r="3"></circle>
+									<circle cx="6" cy="12" r="3"></circle>
+									<circle cx="18" cy="19" r="3"></circle>
+									<line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+									<line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+								</svg>
+							</button>
+						</div>
+					</div>
+					<div class="panel-header">
+						<p class="feature-type"><span id="feature-type">Sélectionnez un point sur la carte</span> <span id="feature-id" class="feature-id"></span></p>
+						<h2 id="feature-title">Aucun point sélectionné</h2>
+					</div>
+					<p id="feature-subtitle" class="muted">Cliquez sur un marqueur pour afficher ses informations.</p>
+					<div id="feature-cover" class="feature-cover"></div>
+					<dl class="feature-meta" id="feature-meta"></dl>
+					<details id="feature-sources" class="feature-sources" hidden>
+						<summary>Mentions dans les sources <span id="feature-sources-count" class="feature-sources__count"></span></summary>
+						<table class="feature-sources__table">
+							<tbody id="feature-sources-rows"></tbody>
+						</table>
+					</details>
+					<p id="feature-description" class="feature-description"></p>
+					<p id="feature-usages" class="feature-description"></p>
+					<p id="feature-comment" class="feature-comment"></p>
+					<p id="feature-legendes" class="feature-comment"></p>
+					<p id="feature-nom-explication" class="feature-description"></p>
+					<p id="feature-environnement" class="feature-description"></p>
+					<p id="feature-entretien" class="feature-description"></p>
+					<div id="feature-images" class="feature-images" aria-live="polite"></div>
+					</div>
+				</aside>
+			</div>
+		</section>
+	</main>
+
+	<dialog class="about-dialog" id="about-dialog" aria-labelledby="about-dialog-title">
+		<div class="about-dialog__header">
+			<h2 id="about-dialog-title">À propos de la carte</h2>
+			<button type="button" class="about-dialog__close" id="about-dialog-close" aria-label="Fermer">✕</button>
+		</div>
+		<article class="references">
+		<div class="contenu about-dialog__intro"><p><b>A la découverte des lavoirs et fontaines de l&#39;île d&#39;Ouessant !</b></p>
+<p><strong>83 lavoirs</strong> et <strong>59 fontaines</strong> ont été inventoriés à ce jour à Ouessant. Nombre d&#39;entre eux existent toujours, certains ont disparu. </p>
+<p>Cette application vous invite à découvrir les lavoirs et fontaines de l&#39;île situés dans l&#39;espace publique ou nettement visibles depuis celui-ci. </p>
+<p>Les éléments situés dans des zones dangereuses, embroussaillées ou dans des jardins ne sont pas affichés.</p>
+<p>Quelques puits remarquables situés en bord de route sont également référencés dans l&#39;application. Un inventaire est en cours de création !</p>
+<blockquote>
+<blockquote>
+<p>Les lavoirs et fontaines peuvent être des endroits dangereux. <b>Les enfants sont sous la responsabilité de leurs parents et ne doivent pas être laissés sans surveillance.</b></p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>Cet inventaire peut comporter des erreurs et des lacunes. Il a vocation a être enrichi au fil du temps. Vous pouvez nous écrire à l&#39;adresse <a href="lepetitpatrimoineouessantin@gmail.com">lepetitpatrimoineouessantin@gmail.com</a> pour y contribuer à votre tour. Par ailleurs, n&#39;hésitez pas à nous contacter si vous possédez un puits dans votre jardin (à Ouessant uniquement) ou des photos des lavoirs, fontaines, etc.</p>
+</blockquote>
+<blockquote>
+<p>L&#39;inventaire des lavoirs et fontaines, partiellement visible dans cette application, est publié sous licence Creative Commons CC BY-NC-SA 4.0 (Attribution - Partage dans les mêmes conditions - Usage non commercial). Il sera accessible à partir du lundi 4 janvier 2027 pour un usage scientifique : @adresseDOIavenir.</p>
+</blockquote></div>
+		<details class="references-accordion" id="contributors-accordion">
+			<summary>Contributeurs</summary>
+			<div id="contributors-content" class="references-accordion__content" aria-live="polite">
+				<p>Chargement des contributeurs...</p>
+			</div>
+		</details>
+		<details class="references-accordion" id="thanks-accordion">
+			<summary>Remerciements</summary>
+			<div id="thanks-content" class="references-accordion__content contenu"><p>Merci aux personnes qui ont partagé leurs connaissances des lavoirs, fontaines et puits d&#39;Ouessant pour enrichir cette application.</p>
+<p>Merci aux membres de l&#39;association Le Petit Patrimoine Ouessantin pour leur travail actif à l&#39;entretien et la rénovation du petit patrimoine ainsi qu&#39;à leurs précédecesseurs des associations Poull Ha Feunteun et Ouessant Friches.</p></div>
+		</details>
+	</article>
+		<div class="contenu about-dialog__credits"><p>Solenn Tual / Le Petit Patrimoine Ouessantin. 2026. Application publiée sous licence CC BY-NC-SA 4.0. <a href="mailto:solenntual.pro@gmail.com">Contact (appli)</a>.<br>
+<a href="mentions-legales.html">Mentions légales et données personnelles</a></p></div>
+	</dialog>
+
+	<div id="image-viewer" class="image-viewer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Agrandissement de l'image">
+		<button type="button" id="image-viewer-close" class="image-viewer__close" aria-label="Fermer l'image">Fermer</button>
+		<button type="button" id="image-viewer-prev" class="image-viewer__nav image-viewer__nav--prev" aria-label="Image précédente">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+				<polyline points="15 18 9 12 15 6"></polyline>
+			</svg>
+		</button>
+		<div class="image-viewer__container">
+			<img id="image-viewer-image" class="image-viewer__image" alt="">
+			<p id="image-viewer-caption" class="image-viewer__caption"></p>
+		</div>
+		<button type="button" id="image-viewer-next" class="image-viewer__nav image-viewer__nav--next" aria-label="Image suivante">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+				<polyline points="9 18 15 12 9 6"></polyline>
+			</svg>
+		</button>
+	</div>
+</body>
+	<script src="./js/map.js"></script>
+	<script src="./js/tiles.js"></script>
+	<script src="./js/parametres.js"></script>
+	<script src="./js/commun.js"></script>
+	<script src="./js/compteur.js"></script>
+	<script src="./js/app.js"></script>
+	<script src="./js/contenu.js"></script>
+</html>

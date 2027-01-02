@@ -1,0 +1,246 @@
+{
+ "type": "FeatureCollection",
+ "name": "puits",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 2,
+    "nom": "Puits de Toull Al Lann",
+    "description": null,
+    "type": "Puits surélevé",
+    "statut": "existant",
+    "acces": "Libre, bordure de route",
+    "src_c1842": true,
+    "sources": "Le puits n'est pas représenté sur le plan parcellaire de 1842. Cependant, plusieurs toponymes mentionnant un puit entoure l'emplacement du puit actuel : \"Liors Puns Bian\",  \"Jardin Tal ar Punç\", \"Liors ar Punç\". Ceci laisse présumer qu'un puit existait déjà à cette époque.",
+    "precision_geom": "exacte",
+    "src_geom": "BD ORTHO",
+    "src_p1910": false,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p4b1254bb-d0e2-4ab5-94ba-ceedc82dd203;c216.04/-11.68/40;m17/48.448199/-5.0912;vd;udefault",
+    "a_voir": true,
+    "identifiant_bdtopo": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.09125606986571,
+     48.44814648061789
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 4,
+    "nom": "Puns Ledan",
+    "description": "\"Puns Ledan\" est le nom associé à la maison.",
+    "type": "Puits surélevé",
+    "statut": "existant",
+    "acces": "Terrain privé",
+    "src_c1842": true,
+    "sources": "Un point bleu visible sur le cadastre de 1842. Le puits a été ajouté à la base de données topographiques de l'IGN en 2025.",
+    "precision_geom": "exacte",
+    "src_geom": "BD ORTHO",
+    "src_p1910": false,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p979173e6-ad47-4511-b322-5051404288a1;c234.43/-5.40/30;m17/48.456401/-5.067025;vd;udefault",
+    "a_voir": true,
+    "identifiant_bdtopo": "PAIHYDRO0000000351745144"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.067129704736177,
+     48.45635529312034
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 8,
+    "nom": "Puits de Kerivarc'h (Sud)",
+    "description": null,
+    "type": "Puits surélevé",
+    "statut": "existant",
+    "acces": "Libre",
+    "src_c1842": false,
+    "sources": "Le puit a été ajouté à la base de données topographiques de l'IGN en 2015.",
+    "precision_geom": "exacte",
+    "src_geom": "BD ORTHO",
+    "src_p1910": false,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p15ca4591-bd2b-4182-ac94-3921e29ea8f2;c3.88/-19.75/30;m17/48.453659/-5.076893;vd;udefault",
+    "a_voir": true,
+    "identifiant_bdtopo": "PAIHYDRO0000000351745137"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.076883166890733,
+     48.45371919147047
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 9,
+    "nom": "Puits de Kerivarc'h (Nord)",
+    "description": null,
+    "type": "Puits surélevé",
+    "statut": "existant",
+    "acces": "Terrain privé, visible depuis la route",
+    "src_c1842": true,
+    "sources": "Un point bleuté (un peu effacé) est visible sur le plan parcellaire cadastral de 1842. ",
+    "precision_geom": "exacte",
+    "src_geom": "BD ORTHO",
+    "src_p1910": false,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p1236ab44-7d89-45a1-ae7c-fb6446b65320;c92.12/-1.59/30;m17/48.45498/-5.078097;vd;udefault",
+    "a_voir": true,
+    "identifiant_bdtopo": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.077939657853324,
+     48.454972696455776
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 18,
+    "nom": "Pompe à eau du port de Lampaul",
+    "description": "La pompe a été installée à la suite d'une décision du conseil municipal le 24 novembre 1929. Elle a été installée gratuitement par les services des Ponts et Chaussées et son entretien était à la charge de la commune. En 2026, la pompe n'est plus fonctionnelle.",
+    "type": "Pompe manuelle",
+    "statut": "existant",
+    "acces": "Libre",
+    "src_c1842": false,
+    "sources": null,
+    "precision_geom": "exacte",
+    "src_geom": "Solenn (Panoramax)",
+    "src_p1910": false,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;pbeedb3f8-4f15-4ae8-b3b3-579a0bfbb88e;c148.46/-14.98/30;m17.81/48.455877/-5.095611;vd;udefault",
+    "a_voir": true,
+    "identifiant_bdtopo": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.095534759702081,
+     48.455848489452116
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 44,
+    "nom": "Puits de Keranchas",
+    "description": null,
+    "type": "Puits surélevé",
+    "statut": "existant",
+    "acces": "Terrain privé, visible depuis la route",
+    "src_c1842": false,
+    "sources": null,
+    "precision_geom": "exacte",
+    "src_geom": "Françoise (terrain)",
+    "src_p1910": false,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;p37e27526-b544-4d04-b36a-8b230bff9439;c49.83/-3.11/30;m17.25/48.468643/-5.095536;vd;udefault",
+    "a_voir": true,
+    "identifiant_bdtopo": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.095435583583921,
+     48.468702351558065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 53,
+    "nom": "Puits du Niou Huella",
+    "description": null,
+    "type": "Puits surélevé",
+    "statut": "existant",
+    "acces": "Libre",
+    "src_c1842": false,
+    "sources": null,
+    "precision_geom": "exacte",
+    "src_geom": "Françoise (terrain)",
+    "src_p1910": false,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;pe47cba35-031c-41ef-975d-1c74e18d1935;c185.88/-15.77/30;m18.19/48.460746/-5.110983;vd;udefault",
+    "a_voir": true,
+    "identifiant_bdtopo": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.11101742289878,
+     48.46069624657692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 66,
+    "nom": null,
+    "description": null,
+    "type": "Puits surélevé",
+    "statut": "existant",
+    "acces": "Terrain privé, visible depuis la route",
+    "src_c1842": false,
+    "sources": "Le puits a été ajouté à la base de données topographiques de l'IGN en 2015.",
+    "precision_geom": "exacte",
+    "src_geom": "Solenn (panoramax)",
+    "src_p1910": false,
+    "panoramax": "https://explore.panoramax.fr/fr/index?s=fp;s2;pb191a599-46a7-4c64-adb3-acbeae0a9365;c156.56/-4.63/75;m17.24/48.460737/-5.093982;vd;udefault",
+    "a_voir": true,
+    "identifiant_bdtopo": "PAIHYDRO0000000351745154"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.093908750887987,
+     48.46062104317738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "fid": 73,
+    "nom": "Puits de la station TSF",
+    "description": null,
+    "type": "Puits",
+    "statut": "à déterminer",
+    "acces": "Terrain privé",
+    "src_c1842": false,
+    "sources": "Un puits est mentionné sur les plans de la station TSF (1929). Il était situé au pignon du bâtiment le plus à l'ouest. A voir s'il existe toujours. A noter que la bâtiment le plus à l'est (aujourd'hui détruit) contenait une grande citerne et qu'un lavoir se trouvait à son pignon.",
+    "precision_geom": "affinée",
+    "src_geom": "Solenn (terrain)",
+    "src_p1910": false,
+    "panoramax": null,
+    "a_voir": true,
+    "identifiant_bdtopo": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.08863879382873,
+     48.45661947016412
+    ]
+   }
+  }
+ ]
+}
